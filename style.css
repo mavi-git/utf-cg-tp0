@@ -1,0 +1,89 @@
+/* Estilo global */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Quicksand', sans-serif;
+  background-color: #fef3e0; /* Amarelo manteiga */
+  color: #5d6d7e; /* Azul bebê */
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #f5cba7; /* Amarelo suave */
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  color: #7f8c8d; /* Azul mais suave */
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.principal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  align-items: center;
+}
+
+.foto-principal {
+  width: 320px;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.texto {
+  flex: 1;
+  min-width: 260px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #5d6d7e;
+}
+
+p {
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.botoes {
+  text-align: center;
+}
+
+button {
+  background-color: #f5cba7;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 8px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #f39c12;
+  transform: scale(1.05);
+}
+
+/* Adicionar mais personalizações */
